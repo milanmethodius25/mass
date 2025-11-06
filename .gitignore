@@ -1,0 +1,43 @@
+/church-frontend/node_modules/
+/church-frontend/build/
+/backend/node_modules/
+/backend/dist/
+/backend/src/uploads/
+/backend/.env
+/admin-dashboard/node_modules/
+
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+
+# Build outputs
+dist/
+build/
+
+# Environment & local config
+.env
+.DS_Store
+
+# Uploads
+backend/uploads/
+
+# Firebase credentials
+backend/src/serviceAccountKey.json
+
+# Logs
+logs/
+*.log
+
+# Ignore nested repos if they exist
+admin-dashboard/.git
+church-frontend/.git
+
+# Cache
+*.cache
+
+
+echo "backend/src/serviceAccountKey.json" >> .gitignore
